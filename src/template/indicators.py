@@ -81,3 +81,4 @@ class WorldBankIndicatorsAPI:
         data = response.json()[-1]
 
         return pandas.json_normalize(data)
+
